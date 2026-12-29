@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Build изходи
+dist/
+build/
+
+# Логове и IDE
+*.log
+.vscode/
+.idea/
